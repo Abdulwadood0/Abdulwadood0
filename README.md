@@ -1,4 +1,3 @@
-# Hi, I'm Abdul Wadoud 
 
 ### Software Engineer | Node.js, NestJS, Python
 
